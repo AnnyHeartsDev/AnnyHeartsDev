@@ -29,6 +29,7 @@ Desenvolvedora focada em automação com **Python**, desenvolvimento **Web Full-
 - **[AnnyZ Bot](https://github.com/AnnyHeartsDev)** — Bot open-source para Discord desenvolvido em Python com comandos slash e modais interativos.
 - **DarkCode Store** — Plataforma web e sistema automatizado de vendas com geração de Pix dinâmico e aplicação de cupons.
 - **Vein Miner Mod (NeoForge)** — Modificação em Java para Minecraft focada em mineração otimizada e registro customizado de eventos.
+- **[CodeDrive](https://codedrive-teal.vercel.app)** — Plataforma web para salvar seus arquivos na Nuvem 
 
 ---
 
