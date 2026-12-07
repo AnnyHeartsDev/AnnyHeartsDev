@@ -33,5 +33,5 @@ Desenvolvedora focada em automação com **Python**, desenvolvimento **Web Full-
 ---
 
 ### 📫 Onde me encontrar
-- 🌐 Site: [Quartinho da AnnyZ](https://discord.gg/eqC2RPpKAE)
+- 🌐 Discord: [Quartinho da AnnyZ](https://discord.gg/eqC2RPpKAE)
 - 💬 Discord: `kdaeve`
